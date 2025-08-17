@@ -1,0 +1,22 @@
+<!-- Write Js program to highlight all of the words over eight character long in the paragraph text (with a red background) -->
+<html>
+<head>
+    <meta charset="utf-8"/>
+    <style>
+        .long-word { background:red ;color:#fff;padding: 0 2px;
+        border-radius: 2px;}
+    </style>
+</head>
+<body>
+    <p>
+        JavaScript manipulation lets  us dynamically emphasize 
+        extraordinally lenghthly
+        terminology within paragraphs for demonstration purposes.
+    </p>
+    <script>
+        document.querySelectorAll("p").forEach(p =>{
+            p.innerHTML = p.innerHTML.replace(/\b(\w{9,})\b/g,'<span class="long-word">$1</span>');
+        });
+    </script>
+</body>
+</html>
